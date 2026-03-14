@@ -1,0 +1,14 @@
+# MCP Server — протокол комунікації між AI та інструментами
+mcp>=1.6.0
+
+# CrewAI — фреймворк для створення AI-агентів
+crewai>=0.80.0
+# crewai-tools з підтримкою MCP — конвертує MCP tools в CrewAI tools
+crewai-tools[mcp]>=1.3.0
+
+# LLM інтеграція — OpenAI через LangChain
+langchain>=1.0.0
+langchain-openai>=1.0.0
+
+# Утиліти
+python-dotenv>=1.0.0
